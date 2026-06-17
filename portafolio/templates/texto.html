@@ -1,0 +1,9 @@
+<p>Tamaño de texto: {{ mi_texto|length }}</p>
+{% load mayusculas %}
+<p>Texto en mayúsculas: {{ mi_texto|mayusculas }}</p>
+
+<ul>
+    {% for lenguaje in lista %}
+    <li>{{ lenguaje }}</li>
+    {% endfor %}
+</ul>
